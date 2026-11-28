@@ -50,7 +50,7 @@
 <br/>
 <br/>
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 543,951 | 🐛 103 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,387 | 🐛 103 | 📅 2026-09-02
 [![CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-blue.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0)
 ![Maintenance](https://img.shields.io/badge/Maintained%3F-YES-green.svg)<br/>
 ![GitHub last commit](https://img.shields.io/github/last-commit/awesome-iwb/awesome-iwb)
@@ -200,7 +200,7 @@
 
 | 名称                                                                                                                                                                                                                               | 开发者                                                                            |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| [SeewoKiller](https://github.com/whstu/SeewoKiller/) ⭐ 47 \| 🐛 3 \| 🌐 Inno Setup \| 📅 2026-10-06 ![GitHub Last Commit](https://img.shields.io/github/last-commit/whstu/SeewoKiller?label=updated)                             | <img src="https://github.com/whstu.png" width="20" height="20"/> `硬硬屎`         |
+| [SeewoKiller](https://github.com/whstu/SeewoKiller/) ⭐ 47 \| 🐛 3 \| 🌐 Inno Setup \| 📅 2026-11-28 ![GitHub Last Commit](https://img.shields.io/github/last-commit/whstu/SeewoKiller?label=updated)                             | <img src="https://github.com/whstu.png" width="20" height="20"/> `硬硬屎`         |
 | [seewo\_jailbreak](https://github.com/CatMe0w/seewo_jailbreak/) ⭐ 25 \| 🐛 1 \| 🌐 Python \| 📅 2024-12-27 ![GitHub Last Commit](https://img.shields.io/github/last-commit/CatMe0w/seewo_jailbreak?label=updated)                | <img src="https://github.com/CatMe0w.png" width="20" height="20"/> `CatMe0w`   |
 | [SeewoMonitorSystem](https://github.com/DengHanxu/SeewoMonitorSystem/)（原仓库，现不可访问）                                                                                                                                                | `DengHanxu`（原作者，账号现不可访问）                                                       |
 | [BanSeewo](https://github.com/DengHanxu/BanSeewo/)（原仓库，现不可访问）                                                                                                                                                                    | `DengHanxu`（原作者，账号现不可访问）                                                       |
@@ -418,16 +418,16 @@ Ink Canvas 的优化版本，添加了更多功能（比如自动收纳、自动
 ![banner](https://raw.githubusercontent.com/Alan-CRL/Inkeys/main/GithubRes/cover2.png#gh-light-mode-only)
 
 ![Hot!](https://img.shields.io/badge/%E9%9D%9E%E5%B8%B8%E6%8E%A8%E8%8D%90-orange)
-[![stars](https://img.shields.io/github/stars/Alan-CRL/Inkeys?style=flat\&color=red)](https://github.com/Alan-CRL/Inkeys/stargazers) ⭐ 1,224 | 🐛 25 | 🌐 C++ | 📅 2026-11-27
-[![forks](https://img.shields.io/github/forks/Alan-CRL/Inkeys?style=flat\&color=blue)](https://github.com/Alan-CRL/Inkeys/forks) ⭐ 1,224 | 🐛 25 | 🌐 C++ | 📅 2026-11-27
-[![Watchers](https://img.shields.io/github/watchers/Alan-CRL/Inkeys?style=flat\&color=green)](https://github.com/Alan-CRL/Inkeys/watchers) ⭐ 1,224 | 🐛 25 | 🌐 C++ | 📅 2026-11-27
-[![Downloads](https://img.shields.io/github/downloads/Alan-CRL/Inkeys/total?style=flat\&logo=github)](https://github.com/Alan-CRL/Inkeys/releases) ⭐ 1,224 | 🐛 25 | 🌐 C++ | 📅 2026-11-27<br/>
-[![GitHub Issues](https://img.shields.io/github/issues-search/Alan-CRL/Inkeys?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/Alan-CRL/Inkeys/issues) ⭐ 1,224 | 🐛 25 | 🌐 C++ | 📅 2026-11-27
-[![GitHub Discussions](https://img.shields.io/github/discussions/Alan-CRL/Inkeys?style=flat)](https://github.com/Alan-CRL/Inkeys/discussions) ⭐ 1,224 | 🐛 25 | 🌐 C++ | 📅 2026-11-27
-[![Created At](https://img.shields.io/github/created-at/Alan-CRL/Inkeys)](https://github.com/Alan-CRL/Inkeys) ⭐ 1,224 | 🐛 25 | 🌐 C++ | 📅 2026-11-27
-[![GitHub Last Commit](https://img.shields.io/github/last-commit/Alan-CRL/Inkeys)](https://github.com/Alan-CRL/Inkeys/commits/master) ⭐ 1,224 | 🐛 25 | 🌐 C++ | 📅 2026-11-27<br/>
-[![GitHub Language Count](https://img.shields.io/github/languages/count/Alan-CRL/Inkeys)](https://github.com/Alan-CRL/Inkeys) ⭐ 1,224 | 🐛 25 | 🌐 C++ | 📅 2026-11-27
-[![GitHub Top Language](https://img.shields.io/github/languages/top/Alan-CRL/Inkeys)](https://github.com/Alan-CRL/Inkeys) ⭐ 1,224 | 🐛 25 | 🌐 C++ | 📅 2026-11-27
+[![stars](https://img.shields.io/github/stars/Alan-CRL/Inkeys?style=flat\&color=red)](https://github.com/Alan-CRL/Inkeys/stargazers) ⭐ 1,227 | 🐛 26 | 🌐 C++ | 📅 2026-11-27
+[![forks](https://img.shields.io/github/forks/Alan-CRL/Inkeys?style=flat\&color=blue)](https://github.com/Alan-CRL/Inkeys/forks) ⭐ 1,227 | 🐛 26 | 🌐 C++ | 📅 2026-11-27
+[![Watchers](https://img.shields.io/github/watchers/Alan-CRL/Inkeys?style=flat\&color=green)](https://github.com/Alan-CRL/Inkeys/watchers) ⭐ 1,227 | 🐛 26 | 🌐 C++ | 📅 2026-11-27
+[![Downloads](https://img.shields.io/github/downloads/Alan-CRL/Inkeys/total?style=flat\&logo=github)](https://github.com/Alan-CRL/Inkeys/releases) ⭐ 1,227 | 🐛 26 | 🌐 C++ | 📅 2026-11-27<br/>
+[![GitHub Issues](https://img.shields.io/github/issues-search/Alan-CRL/Inkeys?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/Alan-CRL/Inkeys/issues) ⭐ 1,227 | 🐛 26 | 🌐 C++ | 📅 2026-11-27
+[![GitHub Discussions](https://img.shields.io/github/discussions/Alan-CRL/Inkeys?style=flat)](https://github.com/Alan-CRL/Inkeys/discussions) ⭐ 1,227 | 🐛 26 | 🌐 C++ | 📅 2026-11-27
+[![Created At](https://img.shields.io/github/created-at/Alan-CRL/Inkeys)](https://github.com/Alan-CRL/Inkeys) ⭐ 1,227 | 🐛 26 | 🌐 C++ | 📅 2026-11-27
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/Alan-CRL/Inkeys)](https://github.com/Alan-CRL/Inkeys/commits/master) ⭐ 1,227 | 🐛 26 | 🌐 C++ | 📅 2026-11-27<br/>
+[![GitHub Language Count](https://img.shields.io/github/languages/count/Alan-CRL/Inkeys)](https://github.com/Alan-CRL/Inkeys) ⭐ 1,227 | 🐛 26 | 🌐 C++ | 📅 2026-11-27
+[![GitHub Top Language](https://img.shields.io/github/languages/top/Alan-CRL/Inkeys)](https://github.com/Alan-CRL/Inkeys) ⭐ 1,227 | 🐛 26 | 🌐 C++ | 📅 2026-11-27
 ![GitHub License](https://img.shields.io/github/license/Alan-CRL/Inkeys?color=red)
 [![交流群](https://img.shields.io/badge/-%E4%BA%A4%E6%B5%81%E7%BE%A4%20618720802-white?style=flat\&logo=qq)](https://qm.qq.com/cgi-bin/qm/qr?k=9V2l83dc0yP4UYeDF-NkTX0o7_TcYqlh\&jump_from=webapi\&authKey=LsLLUhb1KSzHYbc8k5nCQDqTtRcRUCEE3j+DdR9IgHaF/7JF7LLpY191hsiYEBz6)
 
@@ -484,16 +484,16 @@ Ink Canvas 的优化版本，添加了更多功能（比如自动收纳、自动
 ![banner](https://github.com/user-attachments/assets/598634da-dec5-473c-9765-ce8dcb3a3f76)
 
 ![New!](https://img.shields.io/badge/新项目-blue)
-[![stars](https://img.shields.io/github/stars/InkCanvasForClass/community?style=flat\&color=red)](https://github.com/InkCanvasForClass/community/stargazers) ⭐ 183 | 🐛 28 | 🌐 C# | 📅 2026-11-26
-[![forks](https://img.shields.io/github/forks/InkCanvasForClass/community?style=flat\&color=blue)](https://github.com/InkCanvasForClass/community/forks) ⭐ 183 | 🐛 28 | 🌐 C# | 📅 2026-11-26
-[![Watchers](https://img.shields.io/github/watchers/InkCanvasForClass/community?style=flat\&color=green)](https://github.com/InkCanvasForClass/community/watchers) ⭐ 183 | 🐛 28 | 🌐 C# | 📅 2026-11-26
-[![Downloads](https://img.shields.io/github/downloads/InkCanvasForClass/community/total?style=flat\&logo=github)](https://github.com/InkCanvasForClass/community/releases) ⭐ 183 | 🐛 28 | 🌐 C# | 📅 2026-11-26<br/>
-[![GitHub Issues](https://img.shields.io/github/issues-search/InkCanvasForClass/community?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/InkCanvasForClass/community/issues) ⭐ 183 | 🐛 28 | 🌐 C# | 📅 2026-11-26
-[![GitHub Discussions](https://img.shields.io/github/discussions/InkCanvasForClass/community?style=flat)](https://github.com/InkCanvasForClass/community/discussions) ⭐ 183 | 🐛 28 | 🌐 C# | 📅 2026-11-26
-[![创建d At](https://img.shields.io/github/created-at/InkCanvasForClass/community)](https://github.com/InkCanvasForClass/community) ⭐ 183 | 🐛 28 | 🌐 C# | 📅 2026-11-26
-[![GitHub Last Commit](https://img.shields.io/github/last-commit/InkCanvasForClass/community)](https://github.com/InkCanvasForClass/community/commits/master) ⭐ 183 | 🐛 28 | 🌐 C# | 📅 2026-11-26<br/>
-[![GitHub Language Count](https://img.shields.io/github/languages/count/InkCanvasForClass/community)](https://github.com/InkCanvasForClass/community) ⭐ 183 | 🐛 28 | 🌐 C# | 📅 2026-11-26
-[![GitHub Top Language](https://img.shields.io/github/languages/top/InkCanvasForClass/community)](https://github.com/InkCanvasForClass/community) ⭐ 183 | 🐛 28 | 🌐 C# | 📅 2026-11-26
+[![stars](https://img.shields.io/github/stars/InkCanvasForClass/community?style=flat\&color=red)](https://github.com/InkCanvasForClass/community/stargazers) ⭐ 184 | 🐛 32 | 🌐 C# | 📅 2026-11-28
+[![forks](https://img.shields.io/github/forks/InkCanvasForClass/community?style=flat\&color=blue)](https://github.com/InkCanvasForClass/community/forks) ⭐ 184 | 🐛 32 | 🌐 C# | 📅 2026-11-28
+[![Watchers](https://img.shields.io/github/watchers/InkCanvasForClass/community?style=flat\&color=green)](https://github.com/InkCanvasForClass/community/watchers) ⭐ 184 | 🐛 32 | 🌐 C# | 📅 2026-11-28
+[![Downloads](https://img.shields.io/github/downloads/InkCanvasForClass/community/total?style=flat\&logo=github)](https://github.com/InkCanvasForClass/community/releases) ⭐ 184 | 🐛 32 | 🌐 C# | 📅 2026-11-28<br/>
+[![GitHub Issues](https://img.shields.io/github/issues-search/InkCanvasForClass/community?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/InkCanvasForClass/community/issues) ⭐ 184 | 🐛 32 | 🌐 C# | 📅 2026-11-28
+[![GitHub Discussions](https://img.shields.io/github/discussions/InkCanvasForClass/community?style=flat)](https://github.com/InkCanvasForClass/community/discussions) ⭐ 184 | 🐛 32 | 🌐 C# | 📅 2026-11-28
+[![创建d At](https://img.shields.io/github/created-at/InkCanvasForClass/community)](https://github.com/InkCanvasForClass/community) ⭐ 184 | 🐛 32 | 🌐 C# | 📅 2026-11-28
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/InkCanvasForClass/community)](https://github.com/InkCanvasForClass/community/commits/master) ⭐ 184 | 🐛 32 | 🌐 C# | 📅 2026-11-28<br/>
+[![GitHub Language Count](https://img.shields.io/github/languages/count/InkCanvasForClass/community)](https://github.com/InkCanvasForClass/community) ⭐ 184 | 🐛 32 | 🌐 C# | 📅 2026-11-28
+[![GitHub Top Language](https://img.shields.io/github/languages/top/InkCanvasForClass/community)](https://github.com/InkCanvasForClass/community) ⭐ 184 | 🐛 32 | 🌐 C# | 📅 2026-11-28
 ![GitHub License](https://img.shields.io/github/license/InkCanvasForClass/community?color=red)
 [![Discord](https://img.shields.io/discord/1383039050184917053?style=social\&label=Discord\&logo=discord)](https://discord.gg/ahj7eJWhEG)
 [![交流群](https://img.shields.io/badge/交流群%201054377349-white?style=flat\&logo=qq)](https://qm.qq.com/q/vno1nrxlf2)
@@ -862,16 +862,16 @@ ShowWrite 是一款为视频展台、直播教学等场景设计的软件，支�
 
 ![Hot!](https://img.shields.io/badge/%E9%9D%9E%E5%B8%B8%E6%8E%A8%E8%8D%90-orange)
 ![MDS](https://img.shields.io/badge/MD2%20UI-003E92)
-[![stars](https://img.shields.io/github/stars/ClassIsland/ClassIsland?style=flat\&color=red)](https://github.com/ClassIsland/ClassIsland/stargazers) ⭐ 2,941 | 🐛 380 | 🌐 C# | 📅 2026-11-11
-[![forks](https://img.shields.io/github/forks/ClassIsland/ClassIsland?style=flat\&color=blue)](https://github.com/ClassIsland/ClassIsland/forks) ⭐ 2,941 | 🐛 380 | 🌐 C# | 📅 2026-11-11
-[![Watchers](https://img.shields.io/github/watchers/ClassIsland/ClassIsland?style=flat\&color=green)](https://github.com/ClassIsland/ClassIsland/watchers) ⭐ 2,941 | 🐛 380 | 🌐 C# | 📅 2026-11-11
-[![Downloads](https://img.shields.io/github/downloads/ClassIsland/ClassIsland/total?style=flat\&logo=github)](https://github.com/ClassIsland/ClassIsland/releases) ⭐ 2,941 | 🐛 380 | 🌐 C# | 📅 2026-11-11<br/>
-[![GitHub Issues](https://img.shields.io/github/issues-search/ClassIsland/ClassIsland?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/ClassIsland/ClassIsland/issues) ⭐ 2,941 | 🐛 380 | 🌐 C# | 📅 2026-11-11
-[![GitHub Discussions](https://img.shields.io/github/discussions/ClassIsland/ClassIsland?style=flat)](https://github.com/ClassIsland/ClassIsland/discussions) ⭐ 2,941 | 🐛 380 | 🌐 C# | 📅 2026-11-11
-[![Created At](https://img.shields.io/github/created-at/ClassIsland/ClassIsland)](https://github.com/ClassIsland/ClassIsland) ⭐ 2,941 | 🐛 380 | 🌐 C# | 📅 2026-11-11
-[![GitHub Last Commit](https://img.shields.io/github/last-commit/ClassIsland/ClassIsland)](https://github.com/ClassIsland/ClassIsland/commits/master) ⭐ 2,941 | 🐛 380 | 🌐 C# | 📅 2026-11-11<br/>
-[![GitHub Language Count](https://img.shields.io/github/languages/count/ClassIsland/ClassIsland)](https://github.com/ClassIsland/ClassIsland) ⭐ 2,941 | 🐛 380 | 🌐 C# | 📅 2026-11-11
-[![GitHub Top Language](https://img.shields.io/github/languages/top/ClassIsland/ClassIsland)](https://github.com/ClassIsland/ClassIsland) ⭐ 2,941 | 🐛 380 | 🌐 C# | 📅 2026-11-11
+[![stars](https://img.shields.io/github/stars/ClassIsland/ClassIsland?style=flat\&color=red)](https://github.com/ClassIsland/ClassIsland/stargazers) ⭐ 2,944 | 🐛 380 | 🌐 C# | 📅 2026-11-11
+[![forks](https://img.shields.io/github/forks/ClassIsland/ClassIsland?style=flat\&color=blue)](https://github.com/ClassIsland/ClassIsland/forks) ⭐ 2,944 | 🐛 380 | 🌐 C# | 📅 2026-11-11
+[![Watchers](https://img.shields.io/github/watchers/ClassIsland/ClassIsland?style=flat\&color=green)](https://github.com/ClassIsland/ClassIsland/watchers) ⭐ 2,944 | 🐛 380 | 🌐 C# | 📅 2026-11-11
+[![Downloads](https://img.shields.io/github/downloads/ClassIsland/ClassIsland/total?style=flat\&logo=github)](https://github.com/ClassIsland/ClassIsland/releases) ⭐ 2,944 | 🐛 380 | 🌐 C# | 📅 2026-11-11<br/>
+[![GitHub Issues](https://img.shields.io/github/issues-search/ClassIsland/ClassIsland?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/ClassIsland/ClassIsland/issues) ⭐ 2,944 | 🐛 380 | 🌐 C# | 📅 2026-11-11
+[![GitHub Discussions](https://img.shields.io/github/discussions/ClassIsland/ClassIsland?style=flat)](https://github.com/ClassIsland/ClassIsland/discussions) ⭐ 2,944 | 🐛 380 | 🌐 C# | 📅 2026-11-11
+[![Created At](https://img.shields.io/github/created-at/ClassIsland/ClassIsland)](https://github.com/ClassIsland/ClassIsland) ⭐ 2,944 | 🐛 380 | 🌐 C# | 📅 2026-11-11
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/ClassIsland/ClassIsland)](https://github.com/ClassIsland/ClassIsland/commits/master) ⭐ 2,944 | 🐛 380 | 🌐 C# | 📅 2026-11-11<br/>
+[![GitHub Language Count](https://img.shields.io/github/languages/count/ClassIsland/ClassIsland)](https://github.com/ClassIsland/ClassIsland) ⭐ 2,944 | 🐛 380 | 🌐 C# | 📅 2026-11-11
+[![GitHub Top Language](https://img.shields.io/github/languages/top/ClassIsland/ClassIsland)](https://github.com/ClassIsland/ClassIsland) ⭐ 2,944 | 🐛 380 | 🌐 C# | 📅 2026-11-11
 ![GitHub License](https://img.shields.io/github/license/ClassIsland/ClassIsland?color=red)
 [![加入 QQ 群](https://img.shields.io/badge/-%E4%BA%A4%E6%B5%81%E7%BE%A4%20958840932-white?style=flat\&logo=qq)](https://qm.qq.com/q/4NsDQKiAuQ)
 
@@ -1174,7 +1174,7 @@ ExtraIsland 是一个 ClassIsland 插件，为 ClassIsland 提供了一些小小
 
 `Class Widgets` 提供了强大的通知系统，能够在上下课等时间点推出提醒；此外，插件也可调用通知接口，使其更加实用。`Class Widgets` 致力于提供高度的自定义选项，使每位用户能构建出独一无二的桌面课表。`Class Widgets` 采用了由微软推出的 Fluent Design 设计语言，使界面更加简洁、舒适和流畅，且使用了 QFluentWidgets UI 库。
 
-**静候佳音：全新`Class Widgets 2.0`正在紧锣密鼓的开发中！[GitHub仓库](https://github.com/RinLit-233-shiroko/Class-Widgets-2) ⭐ 214 | 🐛 32 | 🌐 QML | 📅 2026-11-06**
+**静候佳音：全新`Class Widgets 2.0`正在紧锣密鼓的开发中！[GitHub仓库](https://github.com/RinLit-233-shiroko/Class-Widgets-2) ⭐ 214 | 🐛 33 | 🌐 QML | 📅 2026-11-06**
 
 🏷 **关键词**：<br/>
 ![桌面小组件](https://img.shields.io/badge/桌面小组件-white)
@@ -2464,16 +2464,16 @@ PPT 触屏辅助 此程序让你能在 Windows 10/11 中更高效地以“单击
 
 ![banner](https://img-blog.csdnimg.cn/60d799d3637b4fe8a99c295a6bad605b.png#pic_center)
 
-[![stars](https://img.shields.io/github/stars/BengbuGuards/MythwareToolkit?style=flat\&color=red)](https://github.com/BengbuGuards/MythwareToolkit/stargazers) ⭐ 250 | 🐛 6 | 🌐 C++ | 📅 2026-11-22
-[![forks](https://img.shields.io/github/forks/BengbuGuards/MythwareToolkit?style=flat\&color=blue)](https://github.com/BengbuGuards/MythwareToolkit/forks) ⭐ 250 | 🐛 6 | 🌐 C++ | 📅 2026-11-22
-[![Watchers](https://img.shields.io/github/watchers/BengbuGuards/MythwareToolkit?style=flat\&color=green)](https://github.com/BengbuGuards/MythwareToolkit/watchers) ⭐ 250 | 🐛 6 | 🌐 C++ | 📅 2026-11-22
-[![Downloads](https://img.shields.io/github/downloads/BengbuGuards/MythwareToolkit/total?style=flat\&logo=github)](https://github.com/BengbuGuards/MythwareToolkit/releases) ⭐ 250 | 🐛 6 | 🌐 C++ | 📅 2026-11-22<br/>
-[![GitHub Issues](https://img.shields.io/github/issues-search/BengbuGuards/MythwareToolkit?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/BengbuGuards/MythwareToolkit/issues) ⭐ 250 | 🐛 6 | 🌐 C++ | 📅 2026-11-22
-[![GitHub Discussions](https://img.shields.io/github/discussions/BengbuGuards/MythwareToolkit?style=flat)](https://github.com/BengbuGuards/MythwareToolkit/discussions) ⭐ 250 | 🐛 6 | 🌐 C++ | 📅 2026-11-22
-[![Created At](https://img.shields.io/github/created-at/BengbuGuards/MythwareToolkit)](https://github.com/BengbuGuards/MythwareToolkit) ⭐ 250 | 🐛 6 | 🌐 C++ | 📅 2026-11-22
-[![GitHub Last Commit](https://img.shields.io/github/last-commit/BengbuGuards/MythwareToolkit)](https://github.com/BengbuGuards/MythwareToolkit/commits/master) ⭐ 250 | 🐛 6 | 🌐 C++ | 📅 2026-11-22<br/>
-[![GitHub Language Count](https://img.shields.io/github/languages/count/BengbuGuards/MythwareToolkit)](https://github.com/BengbuGuards/MythwareToolkit) ⭐ 250 | 🐛 6 | 🌐 C++ | 📅 2026-11-22
-[![GitHub Top Language](https://img.shields.io/github/languages/top/BengbuGuards/MythwareToolkit)](https://github.com/BengbuGuards/MythwareToolkit) ⭐ 250 | 🐛 6 | 🌐 C++ | 📅 2026-11-22
+[![stars](https://img.shields.io/github/stars/BengbuGuards/MythwareToolkit?style=flat\&color=red)](https://github.com/BengbuGuards/MythwareToolkit/stargazers) ⭐ 251 | 🐛 7 | 🌐 C++ | 📅 2026-11-22
+[![forks](https://img.shields.io/github/forks/BengbuGuards/MythwareToolkit?style=flat\&color=blue)](https://github.com/BengbuGuards/MythwareToolkit/forks) ⭐ 251 | 🐛 7 | 🌐 C++ | 📅 2026-11-22
+[![Watchers](https://img.shields.io/github/watchers/BengbuGuards/MythwareToolkit?style=flat\&color=green)](https://github.com/BengbuGuards/MythwareToolkit/watchers) ⭐ 251 | 🐛 7 | 🌐 C++ | 📅 2026-11-22
+[![Downloads](https://img.shields.io/github/downloads/BengbuGuards/MythwareToolkit/total?style=flat\&logo=github)](https://github.com/BengbuGuards/MythwareToolkit/releases) ⭐ 251 | 🐛 7 | 🌐 C++ | 📅 2026-11-22<br/>
+[![GitHub Issues](https://img.shields.io/github/issues-search/BengbuGuards/MythwareToolkit?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/BengbuGuards/MythwareToolkit/issues) ⭐ 251 | 🐛 7 | 🌐 C++ | 📅 2026-11-22
+[![GitHub Discussions](https://img.shields.io/github/discussions/BengbuGuards/MythwareToolkit?style=flat)](https://github.com/BengbuGuards/MythwareToolkit/discussions) ⭐ 251 | 🐛 7 | 🌐 C++ | 📅 2026-11-22
+[![Created At](https://img.shields.io/github/created-at/BengbuGuards/MythwareToolkit)](https://github.com/BengbuGuards/MythwareToolkit) ⭐ 251 | 🐛 7 | 🌐 C++ | 📅 2026-11-22
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/BengbuGuards/MythwareToolkit)](https://github.com/BengbuGuards/MythwareToolkit/commits/master) ⭐ 251 | 🐛 7 | 🌐 C++ | 📅 2026-11-22<br/>
+[![GitHub Language Count](https://img.shields.io/github/languages/count/BengbuGuards/MythwareToolkit)](https://github.com/BengbuGuards/MythwareToolkit) ⭐ 251 | 🐛 7 | 🌐 C++ | 📅 2026-11-22
+[![GitHub Top Language](https://img.shields.io/github/languages/top/BengbuGuards/MythwareToolkit)](https://github.com/BengbuGuards/MythwareToolkit) ⭐ 251 | 🐛 7 | 🌐 C++ | 📅 2026-11-22
 ![GitHub License](https://img.shields.io/github/license/BengbuGuards/MythwareToolkit?color=red)
 
 </div>
@@ -2560,7 +2560,7 @@ PPT 触屏辅助 此程序让你能在 Windows 10/11 中更高效地以“单击
 
 </div>
 
-EasiAuto 是一个轻量级 CLI 工具，用 Python 编写，专门用于**一键自动登录希沃白板**。它基于 PyAutoGUI 实现图像识别与自动点击，能在希沃一体机或 Windows 电脑上完成账号密码输入与登录操作。支持与 [ClassIsland](https://github.com/ClassIsland/ClassIsland) ⭐ 2,941 | 🐛 380 | 🌐 C# | 📅 2026-11-11 的「自动化」功能联动，实现**按课表自动切换老师账号**，大大提升课堂效率。
+EasiAuto 是一个轻量级 CLI 工具，用 Python 编写，专门用于**一键自动登录希沃白板**。它基于 PyAutoGUI 实现图像识别与自动点击，能在希沃一体机或 Windows 电脑上完成账号密码输入与登录操作。支持与 [ClassIsland](https://github.com/ClassIsland/ClassIsland) ⭐ 2,944 | 🐛 380 | 🌐 C# | 📅 2026-11-11 的「自动化」功能联动，实现**按课表自动切换老师账号**，大大提升课堂效率。
 
 项目已在一台 Windows 10 希沃一体机上长期实测，稳定性良好；如遇误触打断，工具会自动重试。提供 4K 适配、登录前预警提示、日志输出等贴心选项，满足不同教学场景需求。
 
@@ -2971,16 +2971,16 @@ NamePicker 是用 Python 开发的一款简洁的点名软件。提供了最基�
 
 ![banner](https://raw.githubusercontent.com/SECTL/SecRandom/refs/heads/master/data/assets/icon/secrandom-banner.png)
 
-[![stars](https://img.shields.io/github/stars/SECTL/SecRandom?style=flat\&color=red)](https://github.com/SECTL/SecRandom/stargazers) ⭐ 171 | 🐛 5 | 🌐 C# | 📅 2026-11-22
-[![forks](https://img.shields.io/github/forks/SECTL/SecRandom?style=flat\&color=blue)](https://github.com/SECTL/SecRandom/forks) ⭐ 171 | 🐛 5 | 🌐 C# | 📅 2026-11-22
-[![Watchers](https://img.shields.io/github/watchers/SECTL/SecRandom?style=flat\&color=green)](https://github.com/SECTL/SecRandom/watchers) ⭐ 171 | 🐛 5 | 🌐 C# | 📅 2026-11-22
-[![Downloads](https://img.shields.io/github/downloads/SECTL/SecRandom/total?style=flat\&logo=github)](https://github.com/SECTL/SecRandom/releases) ⭐ 171 | 🐛 5 | 🌐 C# | 📅 2026-11-22<br/>
-[![GitHub Issues](https://img.shields.io/github/issues-search/SECTL/SecRandom?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/SECTL/SecRandom/issues) ⭐ 171 | 🐛 5 | 🌐 C# | 📅 2026-11-22
-[![GitHub Discussions](https://img.shields.io/github/discussions/SECTL/SecRandom?style=flat)](https://github.com/SECTL/SecRandom/discussions) ⭐ 171 | 🐛 5 | 🌐 C# | 📅 2026-11-22
-[![创建d At](https://img.shields.io/github/created-at/SECTL/SecRandom)](https://github.com/SECTL/SecRandom) ⭐ 171 | 🐛 5 | 🌐 C# | 📅 2026-11-22
-[![GitHub Last Commit](https://img.shields.io/github/last-commit/SECTL/SecRandom)](https://github.com/SECTL/SecRandom/commits/master) ⭐ 171 | 🐛 5 | 🌐 C# | 📅 2026-11-22<br/>
-[![GitHub Language Count](https://img.shields.io/github/languages/count/SECTL/SecRandom)](https://github.com/SECTL/SecRandom) ⭐ 171 | 🐛 5 | 🌐 C# | 📅 2026-11-22
-[![GitHub Top Language](https://img.shields.io/github/languages/top/SECTL/SecRandom)](https://github.com/SECTL/SecRandom) ⭐ 171 | 🐛 5 | 🌐 C# | 📅 2026-11-22
+[![stars](https://img.shields.io/github/stars/SECTL/SecRandom?style=flat\&color=red)](https://github.com/SECTL/SecRandom/stargazers) ⭐ 172 | 🐛 2 | 🌐 C# | 📅 2026-11-28
+[![forks](https://img.shields.io/github/forks/SECTL/SecRandom?style=flat\&color=blue)](https://github.com/SECTL/SecRandom/forks) ⭐ 172 | 🐛 2 | 🌐 C# | 📅 2026-11-28
+[![Watchers](https://img.shields.io/github/watchers/SECTL/SecRandom?style=flat\&color=green)](https://github.com/SECTL/SecRandom/watchers) ⭐ 172 | 🐛 2 | 🌐 C# | 📅 2026-11-28
+[![Downloads](https://img.shields.io/github/downloads/SECTL/SecRandom/total?style=flat\&logo=github)](https://github.com/SECTL/SecRandom/releases) ⭐ 172 | 🐛 2 | 🌐 C# | 📅 2026-11-28<br/>
+[![GitHub Issues](https://img.shields.io/github/issues-search/SECTL/SecRandom?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/SECTL/SecRandom/issues) ⭐ 172 | 🐛 2 | 🌐 C# | 📅 2026-11-28
+[![GitHub Discussions](https://img.shields.io/github/discussions/SECTL/SecRandom?style=flat)](https://github.com/SECTL/SecRandom/discussions) ⭐ 172 | 🐛 2 | 🌐 C# | 📅 2026-11-28
+[![创建d At](https://img.shields.io/github/created-at/SECTL/SecRandom)](https://github.com/SECTL/SecRandom) ⭐ 172 | 🐛 2 | 🌐 C# | 📅 2026-11-28
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/SECTL/SecRandom)](https://github.com/SECTL/SecRandom/commits/master) ⭐ 172 | 🐛 2 | 🌐 C# | 📅 2026-11-28<br/>
+[![GitHub Language Count](https://img.shields.io/github/languages/count/SECTL/SecRandom)](https://github.com/SECTL/SecRandom) ⭐ 172 | 🐛 2 | 🌐 C# | 📅 2026-11-28
+[![GitHub Top Language](https://img.shields.io/github/languages/top/SECTL/SecRandom)](https://github.com/SECTL/SecRandom) ⭐ 172 | 🐛 2 | 🌐 C# | 📅 2026-11-28
 ![GitHub License](https://img.shields.io/github/license/SECTL/SecRandom?color=red)
 [![交流群](https://img.shields.io/badge/-%E4%BA%A4%E6%B5%81%E7%BE%A4%20833875216-white?style=flat\&logo=qq)](https://qm.qq.com/q/iWcfaPHn7W)
 
@@ -3256,16 +3256,16 @@ Class-Scoring-Program是一个用于协助班委统计和分析班级同学量�
 
 ![banner](./banner/immersive-clock-banner.jpeg)
 
-[![stars](https://img.shields.io/github/stars/QQHKX/Immersive-clock?style=flat\&color=red)](https://github.com/QQHKX/Immersive-clock) ⭐ 80 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09
-[![forks](https://img.shields.io/github/forks/QQHKX/Immersive-clock?style=flat\&color=blue)](https://github.com/QQHKX/Immersive-clock) ⭐ 80 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09
-[![Watchers](https://img.shields.io/github/watchers/QQHKX/Immersive-clock?style=flat\&color=green)](https://github.com/QQHKX/Immersive-clock) ⭐ 80 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09
-[![Downloads](https://img.shields.io/github/downloads/QQHKX/Immersive-clock/total?style=flat\&logo=github)](https://github.com/QQHKX/Immersive-clock) ⭐ 80 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09<br/>
-[![GitHub Issues](https://img.shields.io/github/issues-search/QQHKX/Immersive-clock?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/QQHKX/Immersive-clock) ⭐ 80 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09
-[![GitHub Discussions](https://img.shields.io/github/discussions/QQHKX/Immersive-clock?style=flat)](https://github.com/QQHKX/Immersive-clock/discussions) ⭐ 80 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09
-[![Created At](https://img.shields.io/github/created-at/QQHKX/Immersive-clock)](https://github.com/QQHKX/Immersive-clock) ⭐ 80 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09
-[![GitHub Last Commit](https://img.shields.io/github/last-commit/QQHKX/Immersive-clock)](https://github.com/QQHKX/Immersive-clock/commits/master) ⭐ 80 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09<br/>
-[![GitHub Language Count](https://img.shields.io/github/languages/count/QQHKX/Immersive-clock)](https://github.com/QQHKX/Immersive-clock) ⭐ 80 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09
-[![GitHub Top Language](https://img.shields.io/github/languages/top/QQHKX/Immersive-clock?)](https://github.com/QQHKX/Immersive-clock) ⭐ 80 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09
+[![stars](https://img.shields.io/github/stars/QQHKX/Immersive-clock?style=flat\&color=red)](https://github.com/QQHKX/Immersive-clock) ⭐ 81 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09
+[![forks](https://img.shields.io/github/forks/QQHKX/Immersive-clock?style=flat\&color=blue)](https://github.com/QQHKX/Immersive-clock) ⭐ 81 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09
+[![Watchers](https://img.shields.io/github/watchers/QQHKX/Immersive-clock?style=flat\&color=green)](https://github.com/QQHKX/Immersive-clock) ⭐ 81 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09
+[![Downloads](https://img.shields.io/github/downloads/QQHKX/Immersive-clock/total?style=flat\&logo=github)](https://github.com/QQHKX/Immersive-clock) ⭐ 81 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09<br/>
+[![GitHub Issues](https://img.shields.io/github/issues-search/QQHKX/Immersive-clock?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/QQHKX/Immersive-clock) ⭐ 81 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09
+[![GitHub Discussions](https://img.shields.io/github/discussions/QQHKX/Immersive-clock?style=flat)](https://github.com/QQHKX/Immersive-clock/discussions) ⭐ 81 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09
+[![Created At](https://img.shields.io/github/created-at/QQHKX/Immersive-clock)](https://github.com/QQHKX/Immersive-clock) ⭐ 81 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/QQHKX/Immersive-clock)](https://github.com/QQHKX/Immersive-clock/commits/master) ⭐ 81 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09<br/>
+[![GitHub Language Count](https://img.shields.io/github/languages/count/QQHKX/Immersive-clock)](https://github.com/QQHKX/Immersive-clock) ⭐ 81 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09
+[![GitHub Top Language](https://img.shields.io/github/languages/top/QQHKX/Immersive-clock?)](https://github.com/QQHKX/Immersive-clock) ⭐ 81 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-09
 ![GitHub License](https://img.shields.io/github/license/andycey/QQHKX/Immersive-clock?color=red)
 
 </div>
@@ -3342,16 +3342,16 @@ Class-Scoring-Program是一个用于协助班委统计和分析班级同学量�
 
 ![banner](./banner/360-Class-Guard-banner.png)
 
-[![stars](https://img.shields.io/github/stars/BSOD-MEMZ/360-Class-Guard?style=flat\&color=red)](https://github.com/BSOD-MEMZ/360-Class-Guard) ⭐ 10 | 🐛 1 | 🌐 Python | 📅 2026-09-22
-[![forks](https://img.shields.io/github/forks/BSOD-MEMZ/360-Class-Guard?style=flat\&color=blue)](https://github.com/BSOD-MEMZ/360-Class-Guard) ⭐ 10 | 🐛 1 | 🌐 Python | 📅 2026-09-22
-[![Watchers](https://img.shields.io/github/watchers/BSOD-MEMZ/360-Class-Guard?style=flat\&color=green)](https://github.com/BSOD-MEMZ/360-Class-Guard) ⭐ 10 | 🐛 1 | 🌐 Python | 📅 2026-09-22
-[![Downloads](https://img.shields.io/github/downloads/BSOD-MEMZ/360-Class-Guard/total?style=flat\&logo=github)](https://github.com/BSOD-MEMZ/360-Class-Guard) ⭐ 10 | 🐛 1 | 🌐 Python | 📅 2026-09-22<br/>
-[![GitHub Issues](https://img.shields.io/github/issues-search/BSOD-MEMZ/360-Class-Guard?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/BSOD-MEMZ/360-Class-Guard) ⭐ 10 | 🐛 1 | 🌐 Python | 📅 2026-09-22
-[![GitHub Discussions](https://img.shields.io/github/discussions/BSOD-MEMZ/360-Class-Guard?style=flat)](https://github.com/BSOD-MEMZ/360-Class-Guard) ⭐ 10 | 🐛 1 | 🌐 Python | 📅 2026-09-22
-[![Created At](https://img.shields.io/github/created-at/BSOD-MEMZ/360-Class-Guard)](https://github.com/BSOD-MEMZ/360-Class-Guard) ⭐ 10 | 🐛 1 | 🌐 Python | 📅 2026-09-22
-[![GitHub Last Commit](https://img.shields.io/github/last-commit/BSOD-MEMZ/360-Class-Guard)](https://github.com/BSOD-MEMZ/360-Class-Guard/commits/master) ⭐ 10 | 🐛 1 | 🌐 Python | 📅 2026-09-22<br/>
-[![GitHub Language Count](https://img.shields.io/github/languages/count/BSOD-MEMZ/360-Class-Guard)](https://github.com/BSOD-MEMZ/360-Class-Guard) ⭐ 10 | 🐛 1 | 🌐 Python | 📅 2026-09-22
-[![GitHub Top Language](https://img.shields.io/github/languages/top/BSOD-MEMZ/360-Class-Guard?)](https://github.com/BSOD-MEMZ/360-Class-Guard) ⭐ 10 | 🐛 1 | 🌐 Python | 📅 2026-09-22
+[![stars](https://img.shields.io/github/stars/BSOD-MEMZ/360-Class-Guard?style=flat\&color=red)](https://github.com/BSOD-MEMZ/360-Class-Guard) ⭐ 11 | 🐛 1 | 🌐 Python | 📅 2026-09-22
+[![forks](https://img.shields.io/github/forks/BSOD-MEMZ/360-Class-Guard?style=flat\&color=blue)](https://github.com/BSOD-MEMZ/360-Class-Guard) ⭐ 11 | 🐛 1 | 🌐 Python | 📅 2026-09-22
+[![Watchers](https://img.shields.io/github/watchers/BSOD-MEMZ/360-Class-Guard?style=flat\&color=green)](https://github.com/BSOD-MEMZ/360-Class-Guard) ⭐ 11 | 🐛 1 | 🌐 Python | 📅 2026-09-22
+[![Downloads](https://img.shields.io/github/downloads/BSOD-MEMZ/360-Class-Guard/total?style=flat\&logo=github)](https://github.com/BSOD-MEMZ/360-Class-Guard) ⭐ 11 | 🐛 1 | 🌐 Python | 📅 2026-09-22<br/>
+[![GitHub Issues](https://img.shields.io/github/issues-search/BSOD-MEMZ/360-Class-Guard?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/BSOD-MEMZ/360-Class-Guard) ⭐ 11 | 🐛 1 | 🌐 Python | 📅 2026-09-22
+[![GitHub Discussions](https://img.shields.io/github/discussions/BSOD-MEMZ/360-Class-Guard?style=flat)](https://github.com/BSOD-MEMZ/360-Class-Guard) ⭐ 11 | 🐛 1 | 🌐 Python | 📅 2026-09-22
+[![Created At](https://img.shields.io/github/created-at/BSOD-MEMZ/360-Class-Guard)](https://github.com/BSOD-MEMZ/360-Class-Guard) ⭐ 11 | 🐛 1 | 🌐 Python | 📅 2026-09-22
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/BSOD-MEMZ/360-Class-Guard)](https://github.com/BSOD-MEMZ/360-Class-Guard/commits/master) ⭐ 11 | 🐛 1 | 🌐 Python | 📅 2026-09-22<br/>
+[![GitHub Language Count](https://img.shields.io/github/languages/count/BSOD-MEMZ/360-Class-Guard)](https://github.com/BSOD-MEMZ/360-Class-Guard) ⭐ 11 | 🐛 1 | 🌐 Python | 📅 2026-09-22
+[![GitHub Top Language](https://img.shields.io/github/languages/top/BSOD-MEMZ/360-Class-Guard?)](https://github.com/BSOD-MEMZ/360-Class-Guard) ⭐ 11 | 🐛 1 | 🌐 Python | 📅 2026-09-22
 ![GitHub License](https://img.shields.io/github/license/andycey/BSOD-MEMZ/360-Class-Guard?color=red)
 
 </div>
@@ -3388,7 +3388,7 @@ Class-Scoring-Program是一个用于协助班委统计和分析班级同学量�
 [![GitHub Issues](https://img.shields.io/github/issues-search/xi-guang1/SeatsChanger?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/xi-guang1/SeatsChanger) ⭐ 2 | 🐛 1 | 🌐 Python | 📅 2025-10-18
 [![GitHub Discussions](https://img.shields.io/github/discussions/xi-guang1/SeatsChanger?style=flat)](https://github.com/xi-guang1/SeatsChanger) ⭐ 2 | 🐛 1 | 🌐 Python | 📅 2025-10-18
 [![Created At](https://img.shields.io/github/created-at/xi-guang1/SeatsChanger)](https://github.com/xi-guang1/SeatsChanger) ⭐ 2 | 🐛 1 | 🌐 Python | 📅 2025-10-18
-[![GitHub Last Commit](https://img.shields.io/github/last-commit/xi-guang1/SeatsChanger)](https://github.com/BSOD-MEMZ/360-Class-Guard/commits/master) ⭐ 10 | 🐛 1 | 🌐 Python | 📅 2026-09-22<br/>
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/xi-guang1/SeatsChanger)](https://github.com/BSOD-MEMZ/360-Class-Guard/commits/master) ⭐ 11 | 🐛 1 | 🌐 Python | 📅 2026-09-22<br/>
 [![GitHub Language Count](https://img.shields.io/github/languages/count/xi-guang1/SeatsChanger)](https://github.com/xi-guang1/SeatsChanger) ⭐ 2 | 🐛 1 | 🌐 Python | 📅 2025-10-18
 [![GitHub Top Language](https://img.shields.io/github/languages/top/xi-guang1/SeatsChanger?)](https://github.com/xi-guang1/SeatsChanger) ⭐ 2 | 🐛 1 | 🌐 Python | 📅 2025-10-18
 ![GitHub License](https://img.shields.io/github/license/andycey/xi-guang1/SeatsChanger?color=red)
@@ -3588,16 +3588,16 @@ CSES 是一种通用的课程表交换格式，用于在不同软件之间交换
 
 ![banner](./banner/voicehub-banner.png)
 
-[![stars](https://img.shields.io/github/stars/laoshuikaixue/VoiceHub?style=flat\&color=red)](https://github.com/laoshuikaixue/VoiceHub/stargazers) ⭐ 180 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-24
-[![forks](https://img.shields.io/github/forks/laoshuikaixue/VoiceHub?style=flat\&color=blue)](https://github.com/laoshuikaixue/VoiceHub/forks) ⭐ 180 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-24
-[![Watchers](https://img.shields.io/github/watchers/laoshuikaixue/VoiceHub?style=flat\&color=green)](https://github.com/laoshuikaixue/VoiceHub/watchers) ⭐ 180 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-24
-[![Downloads](https://img.shields.io/github/downloads/laoshuikaixue/VoiceHub/total?style=flat\&logo=github)](https://github.com/laoshuikaixue/VoiceHub/releases) ⭐ 180 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-24<br/>
-[![GitHub Issues](https://img.shields.io/github/issues-search/laoshuikaixue/VoiceHub?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/laoshuikaixue/VoiceHub/issues) ⭐ 180 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-24
-[![GitHub Discussions](https://img.shields.io/github/discussions/laoshuikaixue/VoiceHub?style=flat)](https://github.com/laoshuikaixue/VoiceHub/discussions) ⭐ 180 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-24
-[![Created At](https://img.shields.io/github/created-at/laoshuikaixue/VoiceHub)](https://github.com/laoshuikaixue/VoiceHub) ⭐ 180 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-24
-[![GitHub Last Commit](https://img.shields.io/github/last-commit/laoshuikaixue/VoiceHub)](https://github.com/laoshuikaixue/VoiceHub/commits/master) ⭐ 180 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-24<br/>
-[![GitHub Language Count](https://img.shields.io/github/languages/count/laoshuikaixue/VoiceHub)](https://github.com/laoshuikaixue/VoiceHub) ⭐ 180 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-24
-[![GitHub Top Language](https://img.shields.io/github/languages/top/laoshuikaixue/VoiceHub?)](https://github.com/laoshuikaixue/VoiceHub) ⭐ 180 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-24
+[![stars](https://img.shields.io/github/stars/laoshuikaixue/VoiceHub?style=flat\&color=red)](https://github.com/laoshuikaixue/VoiceHub/stargazers) ⭐ 179 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-28
+[![forks](https://img.shields.io/github/forks/laoshuikaixue/VoiceHub?style=flat\&color=blue)](https://github.com/laoshuikaixue/VoiceHub/forks) ⭐ 179 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-28
+[![Watchers](https://img.shields.io/github/watchers/laoshuikaixue/VoiceHub?style=flat\&color=green)](https://github.com/laoshuikaixue/VoiceHub/watchers) ⭐ 179 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-28
+[![Downloads](https://img.shields.io/github/downloads/laoshuikaixue/VoiceHub/total?style=flat\&logo=github)](https://github.com/laoshuikaixue/VoiceHub/releases) ⭐ 179 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-28<br/>
+[![GitHub Issues](https://img.shields.io/github/issues-search/laoshuikaixue/VoiceHub?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/laoshuikaixue/VoiceHub/issues) ⭐ 179 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-28
+[![GitHub Discussions](https://img.shields.io/github/discussions/laoshuikaixue/VoiceHub?style=flat)](https://github.com/laoshuikaixue/VoiceHub/discussions) ⭐ 179 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-28
+[![Created At](https://img.shields.io/github/created-at/laoshuikaixue/VoiceHub)](https://github.com/laoshuikaixue/VoiceHub) ⭐ 179 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-28
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/laoshuikaixue/VoiceHub)](https://github.com/laoshuikaixue/VoiceHub/commits/master) ⭐ 179 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-28<br/>
+[![GitHub Language Count](https://img.shields.io/github/languages/count/laoshuikaixue/VoiceHub)](https://github.com/laoshuikaixue/VoiceHub) ⭐ 179 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-28
+[![GitHub Top Language](https://img.shields.io/github/languages/top/laoshuikaixue/VoiceHub?)](https://github.com/laoshuikaixue/VoiceHub) ⭐ 179 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-28
 ![GitHub License](https://img.shields.io/github/license/laoshuikaixue/VoiceHub?color=red)
 
 </div>
@@ -3792,16 +3792,16 @@ CSES 是一种通用的课程表交换格式，用于在不同软件之间交换
 
 ### 国家中小学智慧教育平台电子课本下载工具
 
-[![stars](https://img.shields.io/github/stars/Happycola233/tchMaterial-parser?style=flat\&color=red)](https://github.com/Happycola233/tchMaterial-parser/stargazers) ⭐ 7,984 | 🐛 10 | 🌐 Python | 📅 2026-11-26
-[![forks](https://img.shields.io/github/forks/Happycola233/tchMaterial-parser?style=flat\&color=blue)](https://github.com/Happycola233/tchMaterial-parser/forks) ⭐ 7,984 | 🐛 10 | 🌐 Python | 📅 2026-11-26
-[![Watchers](https://img.shields.io/github/watchers/Happycola233/tchMaterial-parser?style=flat\&color=green)](https://github.com/Happycola233/tchMaterial-parser/watchers) ⭐ 7,984 | 🐛 10 | 🌐 Python | 📅 2026-11-26
-[![Downloads](https://img.shields.io/github/downloads/Happycola233/tchMaterial-parser/total?style=flat\&logo=github)](https://github.com/Happycola233/tchMaterial-parser/releases) ⭐ 7,984 | 🐛 10 | 🌐 Python | 📅 2026-11-26<br/>
-[![GitHub Issues](https://img.shields.io/github/issues-search/Happycola233/tchMaterial-parser?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/Happycola233/tchMaterial-parser/issues) ⭐ 7,984 | 🐛 10 | 🌐 Python | 📅 2026-11-26
-[![GitHub Discussions](https://img.shields.io/github/discussions/Happycola233/tchMaterial-parser?style=flat)](https://github.com/Happycola233/tchMaterial-parser/discussions) ⭐ 7,984 | 🐛 10 | 🌐 Python | 📅 2026-11-26
-[![Created At](https://img.shields.io/github/created-at/Happycola233/tchMaterial-parser)](https://github.com/Happycola233/tchMaterial-parser) ⭐ 7,984 | 🐛 10 | 🌐 Python | 📅 2026-11-26
-[![GitHub Last Commit](https://img.shields.io/github/last-commit/Happycola233/tchMaterial-parser)](https://github.com/Happycola233/tchMaterial-parser/commits/master) ⭐ 7,984 | 🐛 10 | 🌐 Python | 📅 2026-11-26<br/>
-[![GitHub Language Count](https://img.shields.io/github/languages/count/Happycola233/tchMaterial-parser)](https://github.com/Happycola233/tchMaterial-parser) ⭐ 7,984 | 🐛 10 | 🌐 Python | 📅 2026-11-26
-[![GitHub Top Language](https://img.shields.io/github/languages/top/Happycola233/tchMaterial-parser?)](https://github.com/Happycola233/tchMaterial-parser) ⭐ 7,984 | 🐛 10 | 🌐 Python | 📅 2026-11-26
+[![stars](https://img.shields.io/github/stars/Happycola233/tchMaterial-parser?style=flat\&color=red)](https://github.com/Happycola233/tchMaterial-parser/stargazers) ⭐ 7,989 | 🐛 9 | 🌐 Python | 📅 2026-11-28
+[![forks](https://img.shields.io/github/forks/Happycola233/tchMaterial-parser?style=flat\&color=blue)](https://github.com/Happycola233/tchMaterial-parser/forks) ⭐ 7,989 | 🐛 9 | 🌐 Python | 📅 2026-11-28
+[![Watchers](https://img.shields.io/github/watchers/Happycola233/tchMaterial-parser?style=flat\&color=green)](https://github.com/Happycola233/tchMaterial-parser/watchers) ⭐ 7,989 | 🐛 9 | 🌐 Python | 📅 2026-11-28
+[![Downloads](https://img.shields.io/github/downloads/Happycola233/tchMaterial-parser/total?style=flat\&logo=github)](https://github.com/Happycola233/tchMaterial-parser/releases) ⭐ 7,989 | 🐛 9 | 🌐 Python | 📅 2026-11-28<br/>
+[![GitHub Issues](https://img.shields.io/github/issues-search/Happycola233/tchMaterial-parser?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/Happycola233/tchMaterial-parser/issues) ⭐ 7,989 | 🐛 9 | 🌐 Python | 📅 2026-11-28
+[![GitHub Discussions](https://img.shields.io/github/discussions/Happycola233/tchMaterial-parser?style=flat)](https://github.com/Happycola233/tchMaterial-parser/discussions) ⭐ 7,989 | 🐛 9 | 🌐 Python | 📅 2026-11-28
+[![Created At](https://img.shields.io/github/created-at/Happycola233/tchMaterial-parser)](https://github.com/Happycola233/tchMaterial-parser) ⭐ 7,989 | 🐛 9 | 🌐 Python | 📅 2026-11-28
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/Happycola233/tchMaterial-parser)](https://github.com/Happycola233/tchMaterial-parser/commits/master) ⭐ 7,989 | 🐛 9 | 🌐 Python | 📅 2026-11-28<br/>
+[![GitHub Language Count](https://img.shields.io/github/languages/count/Happycola233/tchMaterial-parser)](https://github.com/Happycola233/tchMaterial-parser) ⭐ 7,989 | 🐛 9 | 🌐 Python | 📅 2026-11-28
+[![GitHub Top Language](https://img.shields.io/github/languages/top/Happycola233/tchMaterial-parser?)](https://github.com/Happycola233/tchMaterial-parser) ⭐ 7,989 | 🐛 9 | 🌐 Python | 📅 2026-11-28
 ![GitHub License](https://img.shields.io/github/license/Happycola233/tchMaterial-parser?color=red)
 
 </div>
@@ -4343,16 +4343,16 @@ ClassScreenLock是一款防止无计算机基础的学生会在下课/放学后�
 
 ![banner](./banner/不想排座位.png)
 
-[![stars](https://img.shields.io/github/stars/laosan577622/open_fuckseats?style=flat\&color=red)](https://github.com/laosan577622/open_fuckseats/stargazers) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-25
-[![forks](https://img.shields.io/github/forks/laosan577622/open_fuckseats?style=flat\&color=blue)](https://github.com/laosan577622/open_fuckseats/forks) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-25
-[![Watchers](https://img.shields.io/github/watchers/laosan577622/open_fuckseats?style=flat\&color=green)](https://github.com/laosan577622/open_fuckseats/watchers) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-25
-[![Downloads](https://img.shields.io/github/downloads/laosan577622/open_fuckseats/total?style=flat\&logo=github)](https://github.com/laosan577622/open_fuckseats/releases) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-25<br/>
-[![GitHub Issues](https://img.shields.io/github/issues-search/laosan577622/open_fuckseats?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/laosan577622/open_fuckseats/issues) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-25
-[![GitHub Discussions](https://img.shields.io/github/discussions/laosan577622/open_fuckseats?style=flat)](https://github.com/laosan577622/open_fuckseats/discussions) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-25
-[![Created At](https://img.shields.io/github/created-at/laosan577622/open_fuckseats)](https://github.com/laosan577622/open_fuckseats) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-25
-[![GitHub Last Commit](https://img.shields.io/github/last-commit/laosan577622/open_fuckseats)](https://github.com/laosan577622/open_fuckseats/commits/master) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-25<br/>
-[![GitHub Language Count](https://img.shields.io/github/languages/count/laosan577622/open_fuckseats)](https://github.com/laosan577622/open_fuckseats) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-25
-[![GitHub Top Language](https://img.shields.io/github/languages/top/laosan577622/open_fuckseats)](https://github.com/laosan577622/open_fuckseats) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-25
+[![stars](https://img.shields.io/github/stars/laosan577622/open_fuckseats?style=flat\&color=red)](https://github.com/laosan577622/open_fuckseats/stargazers) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-28
+[![forks](https://img.shields.io/github/forks/laosan577622/open_fuckseats?style=flat\&color=blue)](https://github.com/laosan577622/open_fuckseats/forks) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-28
+[![Watchers](https://img.shields.io/github/watchers/laosan577622/open_fuckseats?style=flat\&color=green)](https://github.com/laosan577622/open_fuckseats/watchers) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-28
+[![Downloads](https://img.shields.io/github/downloads/laosan577622/open_fuckseats/total?style=flat\&logo=github)](https://github.com/laosan577622/open_fuckseats/releases) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-28<br/>
+[![GitHub Issues](https://img.shields.io/github/issues-search/laosan577622/open_fuckseats?query=is%3Aopen\&label=issues\&color=purple)](https://github.com/laosan577622/open_fuckseats/issues) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-28
+[![GitHub Discussions](https://img.shields.io/github/discussions/laosan577622/open_fuckseats?style=flat)](https://github.com/laosan577622/open_fuckseats/discussions) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-28
+[![Created At](https://img.shields.io/github/created-at/laosan577622/open_fuckseats)](https://github.com/laosan577622/open_fuckseats) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-28
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/laosan577622/open_fuckseats)](https://github.com/laosan577622/open_fuckseats/commits/master) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-28<br/>
+[![GitHub Language Count](https://img.shields.io/github/languages/count/laosan577622/open_fuckseats)](https://github.com/laosan577622/open_fuckseats) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-28
+[![GitHub Top Language](https://img.shields.io/github/languages/top/laosan577622/open_fuckseats)](https://github.com/laosan577622/open_fuckseats) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-28
 ![GitHub License](https://img.shields.io/github/license/laosan577622/open_fuckseats?color=red)
 
 一个基于 Django 的教室排座系统，覆盖班级管理、名单导入、布局编辑、自动排座、约束规则、小组管理和多格式导出。
@@ -4469,4 +4469,4 @@ ClassScreenLock是一款防止无计算机基础的学生会在下课/放学后�
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
